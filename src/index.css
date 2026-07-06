@@ -1,0 +1,8 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f2f5f9;
+  color: #1a2035;
+  min-height: 100vh;
+}
+input, select, textarea, button { font-family: 'Poppins', sans-serif; }
